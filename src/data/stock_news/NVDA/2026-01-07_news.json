@@ -1,0 +1,40 @@
+{
+  "date": "2026-01-07",
+  "news": [
+    {
+      "title": "Nvidia: AI Spending Alarm Bell",
+      "content": "Nvidia remains a strong AI growth story, but recent aggressive investments raise concerns about capital allocation discipline. Read more on NVDA stock here.",
+      "publish_time": "2026-01-07 01:30:00",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=6a0c52e0c0325dd4cfd2eda821f045558da847cf38367cfb6679822ad651f885"
+    },
+    {
+      "title": "Wall Street clashes on Nvidia's AI cycle expiration date following Jensen Huang's CES keynote",
+      "content": "Wedbush's Dan Ives sees a $6 trillion path for the chip giant, but DA Davidson's Gil Luria warns that the \"AI party\" could face a hangover if the data center cycle begins to roll over.",
+      "publish_time": "2026-01-06 23:10:45",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=932c78e91bc65436dd6185eeeb465d04610493c158438db1bbfa68b33d8a9fbb"
+    },
+    {
+      "title": "Some AI Stocks Pressured In Early 2026 Test, But Nvidia Edges Up",
+      "content": "Nvidia stock rose Tuesday amid a sell-off in many data center plays as investors mulled capital spending on artificial intelligence.",
+      "publish_time": "2026-01-06 23:04:34",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=fc7de614a618110592d8021cfd1257f34bb3e13df36fc911143f564fbc49f3e1"
+    },
+    {
+      "title": "Nvidia, AMD, Intel Introduce New AI Products as CES Tech Event Kicks Off",
+      "content": "Artificial intelligence chip leaders Nvidia (NVDA), Advanced Micro Devices (AMD) and Intel (INTC) un",
+      "publish_time": "2026-01-06 23:02:55",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=51967fbe23987b1bc27a9e3918a16eb262d40f5c79fdc7b1094a9ae3e7998708"
+    },
+    {
+      "title": "Data center cooling-related stocks drop after Nvidia CEO Huang's comments",
+      "content": "Shares of U.S. heating, ventilation and air conditioning-related companies dropped on Tuesday after Nvidia CEO Jensen Huang ​said that the company's upcoming chips could significantly reduce cooling ‌requirements in data centers.  Johnson Controls International dropped 7.5% to $112.40 and Trane Technologies lost 5.3% to $370.40. ‌Both stocks hit multi-month lows and were among the biggest percentage decliners on the S&P 500.  Speaking at the Consumer Electronics Show (CES) in Las Vegas on Monday, Huang said Nvidia's next generation of chips is in \"full production.\"",
+      "publish_time": "2026-01-06 22:57:32",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=48bbc35b9e2b9bcb7812d3d5b1272496ec02d92c7756ae3f7147ba59c9de895a"
+    }
+  ]
+}

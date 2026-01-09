@@ -1,0 +1,40 @@
+{
+  "date": "2026-01-09",
+  "news": [
+    {
+      "title": "US Equity Indexes Mixed as Technology Turns Sour",
+      "content": "US equity indexes traded mixed in midday trading on Thursday amid a sell-off in technology, which hi",
+      "publish_time": "2026-01-08 23:07:43",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=60ab471a4425dc87a0942d3df84013925dddb04a3b84e4216ce19ace69fe4d69"
+    },
+    {
+      "title": "Snowflake (SNOW) Is Up 6.4% After Deepening Google Gemini 3 Integration Into Cortex AI Environment",
+      "content": "In early January 2026, Snowflake announced an expanded collaboration with Google Cloud, integrating Google’s Gemini 3 large language models directly into Snowflake Cortex AI so enterprises can build generative AI applications on governed data without moving it between platforms, while also extending Snowflake’s regional availability on Google Cloud and upgrading its infrastructure on Axion-based C4A machines. This deeper integration of Gemini 3 inside Snowflake’s environment strengthens its...",
+      "publish_time": "2026-01-08 22:51:52",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=87125f53d0cccf75544c40d58d7be53a7a1af89751c8a003fee9909b791ee046"
+    },
+    {
+      "title": "Couple Earning $200K With $555K Debt Call Bankruptcy An Escape — 'Ramsey' Host Says They're 'Broke People' Facing A 'Living Hell'",
+      "content": "Bankruptcy felt like an escape to a couple earning about $200,000 a year after their debt climbed to roughly $555,000. Regina, a caller from San Antonio, said the pressure had become overwhelming. \"What do you do when you can't pay the minimums?\" she asked host George Kamel on \"The Ramsey Show.\" She said the couple was overwhelmed by creditor calls and unsure whether to keep answering them, try negotiating payments, or allow accounts to fall behind. Don't Miss: The AI Marketing Platform Backed b",
+      "publish_time": "2026-01-08 22:16:16",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=50b3174e15ffa4f6e85c62469a71e2559ec4832ef600872eb80bc322012bb925"
+    },
+    {
+      "title": "Alphabet Shares Keep Climbing, Defying Broader Tech Weakness",
+      "content": "Tech shares have been stumbling lately, but Alphabet is a glaring exception. Shares of the Google-parent were up about 1% Thursday–on pace for their first record close since late November–even as the information technology sector of the S&P 500 was down more than 1.",
+      "publish_time": "2026-01-08 22:08:57",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8d39550d0534efc497339914d7b5bfa68cd6a8c3225bcf0951907fbe23d9e560"
+    },
+    {
+      "title": "GOOGL Best Performing Magnificent 7 Stock in a Year: Buy or Hold Now?",
+      "content": "Alphabet's 64.7% stock surge tops the Magnificent 7, fueled by AI-driven gains in search and cloud despite valuation concerns.",
+      "publish_time": "2026-01-08 22:05:00",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a16548c1467bb8356851d6d6dea0898b759df95f893ad36b3311a7952458e47e"
+    }
+  ]
+}

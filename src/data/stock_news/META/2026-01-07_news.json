@@ -1,0 +1,40 @@
+{
+  "date": "2026-01-07",
+  "news": [
+    {
+      "title": "Meta: Recent Pullback Is Your New Year's Gift",
+      "content": "Meta Platforms, Inc.âs pullback makes valuation compelling: forward P/E ~21.5x amid strong margins. Click for this updated look at META stock prospects.",
+      "publish_time": "2026-01-06 23:21:59",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=027d40ab5139b81100e2accf27e5354b3b834111e1892ccfe9e9ba436cf7c3bd"
+    },
+    {
+      "title": "Nvidia, AMD, Intel Introduce New AI Products as CES Tech Event Kicks Off",
+      "content": "Artificial intelligence chip leaders Nvidia (NVDA), Advanced Micro Devices (AMD) and Intel (INTC) un",
+      "publish_time": "2026-01-06 23:02:55",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=51967fbe23987b1bc27a9e3918a16eb262d40f5c79fdc7b1094a9ae3e7998708"
+    },
+    {
+      "title": "Meta Delays International Rollout for Ray-Ban Display Glasses",
+      "content": "‘Because of this unprecedented demand and limited inventory, we’ve decided to pause our planned international expansion,’ Meta said.",
+      "publish_time": "2026-01-06 22:59:00",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=84b40853f7010c14d8801ffaf6acfb245dcfb114ad1fb5d12ea97a79f2bc7e1f"
+    },
+    {
+      "title": "Equities extend record run, oil eases",
+      "content": "Global stock markets advanced on Tuesday to fresh record highs while oil prices eased as investors tracked developments surrounding crude-rich Venezuela as well as the outlook for the global economy.Oil prices pulled lower after having spent much of Tuesday higher.",
+      "publish_time": "2026-01-06 22:26:23",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d769fc3fe7d81241910f70244e22b7e8621f2b73f7a4105814eed38996046943"
+    },
+    {
+      "title": "Meta Pauses Global Rollout For Ray-Ban Display Smart Glasses, Citing Strong U.S. Demand",
+      "content": "The tech giant said strong demand and limited inventory are behind a delayed expansion for Meta Ray-Ban Displays.",
+      "publish_time": "2026-01-06 22:09:12",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0609d7f4c4c8743495d4a0b7751004433cc097533497ed1616e9cdfce344e707"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-01-09",
+  "news": [
+    {
+      "title": "Nvidia’s new Alpamayo project: What it means for Tesla?",
+      "content": "Investing.com -- Nvidia’s latest push into “Physical AI” is raising fresh questions about how quickly traditional automakers can close the autonomy gap with Tesla, according to new analysis from Morgan Stanley.",
+      "publish_time": "2026-01-08 22:09:56",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=181feb6509ff600d3f2983a5218482d5453cd61ef2f849789e220414ba9a8816"
+    },
+    {
+      "title": "GOOGL Best Performing Magnificent 7 Stock in a Year: Buy or Hold Now?",
+      "content": "Alphabet's 64.7% stock surge tops the Magnificent 7, fueled by AI-driven gains in search and cloud despite valuation concerns.",
+      "publish_time": "2026-01-08 22:05:00",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a16548c1467bb8356851d6d6dea0898b759df95f893ad36b3311a7952458e47e"
+    },
+    {
+      "title": "Jensen Huang Says Tesla FSD Is 'State-Of-The-Art,' Explains How Nvidia's Alpamayo Is Different",
+      "content": "Nvidia Corp (NASDAQ:NVDA) CEO Jensen Huang has hailed the progress made by Tesla Inc.'s (NASDAQ:TSLA) Full Self-Driving (FSD) system, saying that the Elon Musk-led EV giant’s approach was “hard to criticize.” FSD Is State-Of-The-Art, Says Jensen Huang Huang, in an interview with Bloomberg's Ed Ludlow on Tuesday, was asked about the differences between Nvidia's approach to self-driving in comparison with Tesla's FSD. Huang shared that the outlier between Alpamayo and Tesla’s FSD was the former’s",
+      "publish_time": "2026-01-08 22:01:42",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7b8d4ef51aff6406f383ca882378e045665d9e7685b44639ddfade3c928b69ea"
+    },
+    {
+      "title": "Archer Aviation Stock Pops. Nvidia’s Ai Chips Will Fly Air Taxis.",
+      "content": "Shares of Archer Aviation climbed on Thursday after the aircraft maker announced a partnership with chip maker Nvidia at this year’s Consumer Electronics Show in Las Vegas.  Archer, which produces electric vertical takeoff and landing aircraft, or eVTOL, and Nvidia will develop the “next generation of artificial intelligence technologies for aviation using the NVIDIA IGX Thor platform,” the announcement said.  Thor is Nvidia’s computing platform for mobility applications.",
+      "publish_time": "2026-01-08 21:53:00",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f9dca4db1a6c70ff7e3c35327cc495dc9cad06fb32cc2150989f5a89a6edccba"
+    },
+    {
+      "title": "This Analyst Explains Why Tesla Is Not A Typical 'Meme Stock' And Which Sectors Will Drive The Next Frenzy",
+      "content": "Dave Mazza, managing director and head of product at Roundhill Investments, discussed the evolving landscape of meme stocks between 2021 to 2025 and how the influence of retail investors will define the segment this year. Meme Stocks Shift As Retail Power Grows Mazza, during an interview with the Schwab Network on Tuesday, highlighted that the meme stocks, which initially represented Main Street’s struggle against Wall Street, to focus on stocks with high short interest and heavy hedge fund owne",
+      "publish_time": "2026-01-08 21:31:06",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f5b96da87d54780406ad9ce0387ed2e960eed692254551d30aaad3fe2421d5d2"
+    }
+  ]
+}

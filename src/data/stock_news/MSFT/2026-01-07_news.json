@@ -1,0 +1,40 @@
+{
+  "date": "2026-01-07",
+  "news": [
+    {
+      "title": "Some AI Stocks Pressured In Early 2026 Test, But Nvidia Edges Up",
+      "content": "Nvidia stock rose Tuesday amid a sell-off in many data center plays as investors mulled capital spending on artificial intelligence.",
+      "publish_time": "2026-01-06 23:04:34",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=fc7de614a618110592d8021cfd1257f34bb3e13df36fc911143f564fbc49f3e1"
+    },
+    {
+      "title": "Nvidia, AMD, Intel Introduce New AI Products as CES Tech Event Kicks Off",
+      "content": "Artificial intelligence chip leaders Nvidia (NVDA), Advanced Micro Devices (AMD) and Intel (INTC) un",
+      "publish_time": "2026-01-06 23:02:55",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=51967fbe23987b1bc27a9e3918a16eb262d40f5c79fdc7b1094a9ae3e7998708"
+    },
+    {
+      "title": "The Fight Over Making Data Centers Power Down to Avoid Blackouts",
+      "content": "Power-grid operators are asking tech companies to supply their own electricity—or go dark at times—but many are pushing back.",
+      "publish_time": "2026-01-06 22:30:00",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5eb6ff803eb85ddae80cc4694980fb2bb4d638e8003d3fc5f59636def6888d18"
+    },
+    {
+      "title": "Stocks Pull Back Early Gains. S&P 500 Slips Below Record Level.",
+      "content": "Early gains on Tuesday were already reversing as the morning rolled on. The S&P 500 was up just 0.2% after briefly pulling above its highest close on record. The Dow cut its gain to 150 points, or 0.3%.",
+      "publish_time": "2026-01-06 21:47:10",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d4b045a687175124c56acd5b5c1f3b4f39983b074ca675b3bcebde3a93c096b7"
+    },
+    {
+      "title": "The MaM Portfolio: 2025 Full Year Review",
+      "content": "Explore a concentrated global portfolio plus Bitcoin, Q2 changes (BAM, AXON) and performance vs S&P 500/Nasdaq/MSCI amid German taxesâread now.",
+      "publish_time": "2026-01-06 21:45:28",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=8567c88ecc4340c23b669232a6bcd96ec4ddcdccedbc2997b41a80fd5270b2f3"
+    }
+  ]
+}

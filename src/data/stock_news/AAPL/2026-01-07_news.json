@@ -1,0 +1,40 @@
+{
+  "date": "2026-01-07",
+  "news": [
+    {
+      "title": "STMicroelectronics shares jump 7% on report Apple in talks over LiDAR sensors",
+      "content": "Investing.com -- U.S. listed shares of STMicroelectronics NV (EPA:STMPA) rose about 7% on Wednesday after industry sources said Apple is in talks to adopt the chipmaker’s LiDAR sensors in future iPhones, a move that would mark a shift away from Apple’s current single-supplier setup.",
+      "publish_time": "2026-01-06 23:09:21",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1ca064c5b3d967a1b65e9030c185f5293efcf894b12017c10ad6087068de61e5"
+    },
+    {
+      "title": "OECD Revises Global Minimum Tax, Grants US Exemption",
+      "content": "Nearly 150 countries back a revised OECD deal excluding large US multinationals from the 15% minimum tax.",
+      "publish_time": "2026-01-06 23:03:16",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=54b10144ddf25fd29e5cf459193ce69b090b11c38213596b2b104d0dce5931c9"
+    },
+    {
+      "title": "Meta Delays International Rollout for Ray-Ban Display Glasses",
+      "content": "‘Because of this unprecedented demand and limited inventory, we’ve decided to pause our planned international expansion,’ Meta said.",
+      "publish_time": "2026-01-06 22:59:00",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=84b40853f7010c14d8801ffaf6acfb245dcfb114ad1fb5d12ea97a79f2bc7e1f"
+    },
+    {
+      "title": "Stock Market Today: Dow Holds Above 49,000 With Nvidia's Aid; Sandisk Soars (Live Coverage)",
+      "content": "The Dow Jones index rises Tuesday as Nvidia climbs. Palantir shows robust action as Western Digital stock rallies.",
+      "publish_time": "2026-01-06 22:28:03",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=22e7743ad69d0b72e50c2449e21f278d676f16a8749fdd1f6ec6a1ee93ebae7d"
+    },
+    {
+      "title": "Stocks Pull Back Early Gains. S&P 500 Slips Below Record Level.",
+      "content": "Early gains on Tuesday were already reversing as the morning rolled on. The S&P 500 was up just 0.2% after briefly pulling above its highest close on record. The Dow cut its gain to 150 points, or 0.3%.",
+      "publish_time": "2026-01-06 21:47:10",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d4b045a687175124c56acd5b5c1f3b4f39983b074ca675b3bcebde3a93c096b7"
+    }
+  ]
+}
